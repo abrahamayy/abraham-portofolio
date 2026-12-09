@@ -21,7 +21,7 @@
   --pad:20px; --header:60px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 12px);-webkit-text-size-adjust:100%;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 12px);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--space);color:var(--text);font:400 16px/1.65 var(--body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 body.lock{overflow:hidden}
 img,svg{display:block;max-width:100%}
@@ -90,7 +90,7 @@ h2{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,8vw,3.4rem)
 .reveal.in{opacity:1;transform:none}
 
 /* hero */
-.hero{min-height:100vh;min-height:100svh;display:flex;align-items:flex-start;padding:calc(var(--header) + 8px) 0 56px;position:relative;overflow:hidden}
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:flex-start;padding:calc(var(--header) + 8px) 0 56px;position:relative}
 .hero .wrap{position:relative;z-index:1;width:100%}
 .hero .wrap > div{position:relative;z-index:1}
 .planet{position:absolute;z-index:-1;left:auto;right:-150px;top:50%;width:250px;aspect-ratio:1;margin:-125px 0 0 0;opacity:.8;border-radius:50%;background:radial-gradient(circle at 32% 30%,#cfc6ff 0%,var(--purple) 26%,#1d2a6b 58%,var(--navy) 82%);box-shadow:inset -30px -24px 60px rgba(5,6,13,.85),0 0 90px rgba(108,75,255,.3);animation:float 9s ease-in-out infinite}
@@ -260,7 +260,7 @@ footer{padding:32px 0 44px;border-top:1px solid var(--line);font-size:14px;displ
         <p class="avail"><i aria-hidden="true"></i><span id="avail"></span></p>
         <h1>Abraham<span>.</span><span class="planet" aria-hidden="true"><span class="ring"></span></span></h1>
         <p class="sub" data-i="hero.sub" data-html="1">Independent Professional.<br>Business-minded. Creative-driven. Solution-oriented.</p>
-        
+        <p class="lead" data-i="hero.lead">Exploring ideas, building solutions, and creating meaningful experiences across business and technology.</p>
         <p class="intro" data-i="hero.intro">An independent professional interested in building practical solutions, exploring business opportunities, and turning ideas into meaningful projects. I work across business operations, digital development, administration, and creative problem-solving.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#works" data-i="hero.cta1">Explore My Universe</a>
